@@ -1,0 +1,8 @@
+{
+  "startupCommands": [
+    "cd backend && pip install -r requirements.txt -q && uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+    "npm install && npm run dev"
+  ],
+  "projectId": "58734d10-fef0-4182-a2ee-a7c935172e1f",
+  "templateId": "nextjs"
+}
