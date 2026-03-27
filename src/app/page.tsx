@@ -72,7 +72,7 @@ export default function Home() {
         formData.append("job_description", jobDescription);
       }
 
-      const res = await fetch("http://127.0.0.1:8080/analyze", {
+      const res = await fetch("https://ai-resume-analyser-backend-ju4r.onrender.com/analyze", {
         method: "POST",
         body: formData,
       });
